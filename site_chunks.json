@@ -3702,5 +3702,309 @@
       "title": "MK Speech recognition",
       "source": "IIS_P10 - NLP.pdf"
     }
+  },
+  {
+    "text": "Наслов: Resources\n\nResources\n◼Lucas Beyer – Google - https://www.youtube.com/watch?v=UpfcyzoZ644\n◼https://huggingface.co/learn/llm-course/chapter1/1\n2",
+    "metadata": {
+      "page": 2,
+      "title": "Resources",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: RNN  LSTM Limitations\n\nRNN & LSTM Limitations\n◼Difficult to train - Sequential processing limits parallelization during training.\n◼Very long gradient paths\nLSTM on 100-word doc has gradients like 100-layer network\n◼Transfer learning never really worked\nPossible, but less scalable and less widely adopted. \nTransformers made large-scale pretraining and transfer learning significantly more \npractical.\n◼Needs specific labelled dataset for every task\n◼Solution: Attention models, Transformers\nhttps://youtu.be/S27pHKBEp30\nLSTM is dead. Long Live Transformers! – Not really ☺\nLSTM и GRU сè уште се корисни за\nstreaming, time-series и embedded AI.",
+    "metadata": {
+      "page": 3,
+      "title": "RNN  LSTM Limitations",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention\n\nAttention\n◼In LSTM encoder-decoder all input sequences are forced to be \nencoded to a fixed length internal vector. This limits the performance, \nespecially with long input sequences\n◼Attention frees the encoder-decoder architecture from the fixed-length \ninternal representation.\nhttps://www.youtube.com/watch?v=W2rWgXJBZhU",
+    "metadata": {
+      "page": 4,
+      "title": "Attention",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Transformers\n\nTransformers\n◼Set of encoders and set of decoders\n◼The Transformer built upon RNNs by not \nusing an RNN structure\n◼Highlighting that that the attention \nmechanisms alone, without recurrent \nsequential processing, are powerful \nenough to achieve the performance of \nRNNs with attention.\nhttps://github.com/huggingface/transformers",
+    "metadata": {
+      "page": 5,
+      "title": "Transformers",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Transformers\n\nTransformers\n◼Transformers use non-sequential processing: \nSentences are processed as a whole, rather than word \nby word\n◼Transformers are faster than RNN-based models as \nall the input is ingested once. \n◼Training LSTMs is harder when compared with \ntransformer networks, since the number of \nparameters is a lot more in LSTM networks. \n◼Moreover, transfer learning is challenging in LSTM \nnetworks.\nhttps://github.com/huggingface/transformers",
+    "metadata": {
+      "page": 6,
+      "title": "Transformers",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Transformers – Advantages\n\nTransformers – Advantages \n◼Easier to train, more efficient\n◼Transfer Learning works\nPre-trained models can be fine-tuned for. New tasks\n◼Can be trained on unlabeled text\nAll the world’s text data is now valid training data\n◼LSTM still good when\nSequence length long or infinite. Transformers are N^2\nE.g., real-time control for robotics\nCan’t pre-train on large corpus (small, fixed data and tasks)",
+    "metadata": {
+      "page": 8,
+      "title": "Transformers – Advantages",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Transformers – Disadvantages\n\nTransformers – Disadvantages \n◼Transformers do not work well on small datasets \nand tasks\nTransfer learning and fine-tunning works!\n9",
+    "metadata": {
+      "page": 9,
+      "title": "Transformers – Disadvantages",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: The classic landscape:\n\nThe classic landscape:\nOne architecture per \n\"community\"",
+    "metadata": {
+      "page": 10,
+      "title": "The classic landscape:",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Computer Vision\n\nComputer Vision\nConvolutional NNs (+ResNets)\nNatural Lang. Proc.\nRecurrent NNs (+LSTMs)\nTranslation\nSeq2Seq\nSpeech\nDeep Belief Nets (+non-DL)\nh         e         l                                    l          \no\n[1] CNN image CC-BY-SA by Aphex34 for Wikipedia https://commons.wikimedia.org/wiki/File:Typical_cnn.png\n[2] RNN image CC-BY-SA by GChe for Wikipedia https://commons.wikimedia.org/wiki/File:The_LSTM_Cell.svg\nGRBM\nRBM\nRBM\nDBN\nDBN\nDBN\nh   e   l    l   o  </s>\ns   a   l    u   t\ns   a   l    u   t  \n</s>\n[1]\n[2]",
+    "metadata": {
+      "page": 11,
+      "title": "Computer Vision",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: The Transformers takeover:\n\nThe Transformer's takeover:\nOne community at a time",
+    "metadata": {
+      "page": 12,
+      "title": "The Transformers takeover:",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Computer Vision\n\nComputer Vision\nNatural Lang. Proc.\nTranslation\nSpeech\nReinf. Learning\nGraphs/Science\nTransformer image source: \"Attention Is All You Need\" paper\nNot completely true",
+    "metadata": {
+      "page": 13,
+      "title": "Computer Vision",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Neural Machine Translation by Jointly Learning to Align and Translate\n\nNeural Machine Translation by Jointly Learning to Align and Translate\n2014, Dzmitry Bahdanau, KyungHyun Cho, Yoshua Bengio\nSource (input)\nTarget (output)\nFrench – English translation\nl’  ---- the man (masculine)\nboth together",
+    "metadata": {
+      "page": 16,
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need\n\nAttention Is All You Need\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. \nGomez, Łukasz Kaiser, Illia Polosukhin",
+    "metadata": {
+      "page": 17,
+      "title": "Attention Is All You Need",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need\n\nAttention Is All You Need\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nAttention is a function similar to a \"soft\" kv dictionary lookup:\nQuery q\nKeys k\nValues v\nAttention weights a\n1.\nAttention weights a1:N are query-key similarities:\nâi = q · ki\nNormalized via softmax: ai = eâi/ ∑jeâj\nOutput z\n2.Output z is attention-weighted average of values v1:N:\nz = ∑iâivi = â · v\n3.Usually, k and v are derived from the same input x:\nk = Wk· x\nv = Wv· x\nThe query q can come from a separate input y:\nq = Wq · y\nOr from the same input x! Then we call it \"self attention\":\nq = Wq · x\nInput x \nWk\nWv\n...\n...\n...\nDictionary \n(dot product = cosine similarity + magnitude)\nN\nN\nN\nweighted \naverage\ndot \nproduct\n•\nEach token/vector generates one query\n•\nFor each token we get one output\nThe result is weighted average \nsum of the values of the most \nsimilar Keys\nMore similar, higher value\nlinear projections",
+    "metadata": {
+      "page": 18,
+      "title": "Attention Is All You Need",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need\n\nAttention Is All You Need\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nAttention is a function similar to a \"soft\" kv dictionary lookup:\nQuery q\nKeys k\nValues v\nOutput z\n...\n...\nDictionary \nN\nN\nN\nweighted \naverage\ndot \nproduct\n•\nEach token/vector generates one query\n•\nFor each token we get one output\nThe result is weighted average \nsum of the values of the most \nsimilar Keys\nСекој токен веќе има своја\nвекторска репрезентација Xi\nОд истиот вектор, преку три\nразлични научени матрици, \nгенерираме три нови\nвектори:",
+    "metadata": {
+      "page": 19,
+      "title": "Attention Is All You Need",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need\n\nAttention Is All You Need\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nAttention is a function similar to a \"soft\" kv dictionary lookup:\nQuery q\nKeys k\nValues v\nAttention weights a\n1.\nAttention weights a1:N are query-key similarities:\nâi = q · ki\nNormalized via softmax (sum to 1): ai = eâi/ ∑jeâj\nOutput z\n2.Output z is attention-weighted average of values v1:N:\nz = ∑iâivi = â · v\n3.Usually, k and v are derived from the same input x:\nk = Wk· x\nv = Wv· x\nThe query q can come from a separate input y:\nq = Wq · y\nOr from the same input x! Then we call it \"self attention\":\nq = Wq · x\nInput x \nWk\nWv\n...\n...\n...\nDictionary \n(dot product = cosine similarity + magnitude)\nN\nN\nN\nweighted \naverage\ndot \nproduct\n•\nEach token/vector generates one query\n•\nFor each token we get one output\nThe result is weighted average \nsum of the values of the most \nsimilar Keys\nMore similar, higher value\nlinear projections",
+    "metadata": {
+      "page": 20,
+      "title": "Attention Is All You Need",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Key takeaway:\n\nKey takeaway:\n- Query and Keys determine the attention weights. \n- Values determine the information being combined.\nAttention - Numerical Example",
+    "metadata": {
+      "page": 21,
+      "title": "Key takeaway:",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: But thats not actually it There are a few more details:\n\nBut that's not actually it! There are a few more details:\nAttention Is All You Need\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nQueries q1:M\nAttention matrix A\nOutputs z1:M\n1.\nWe usually use many queries q1:M, not just one.\nStacking them leads to the Attention matrix A1:N,1:M\nand subsequently to many outputs:\nz1:M = Attn(q1:M,x) = [Attn(q1,x) | Attn(q2,x) | ... | Attn(qM,x)]\n2. \nWe usually use \"multi-head\" attention. This means the\noperation is repeated K times and the results are\nconcatenated along the feature (embedding) dimension. \n- Why? Works better and faster\nQueries q1:M\nAttention matrix A\nOutputs z1:M\nQueries q1:M\nAttention matrix A\nOutputs z1:M\nQueries q1:M\nAttention matrix A\nOutputs z1:M\nQueries q1:M\nAttention matrix A\nOutputs z1:M\nAttn1(qi,x) \nzi = ⎛Attn2(qi,x) ⎞\n....         \n⎝ AttnK(qi,x)⎠\nAttention matrix A\nAttention matrix A\nQueries q1:M\n3 Attention matrices\nOutputs z1:M\n3. \nThe most commonly seen formulation of attention:\nz = softmax(QK'/√dkey)V\nThe vector becomes a matrix\n3 heads\nNote that the complexity is O(N2)\nNormalize so that the softmax does not become \nstep function (one-hot) – Gradient is big\nd – is the dimension of the vectors/key\n4 queries",
+    "metadata": {
+      "page": 22,
+      "title": "But thats not actually it There are a few more details:",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Multi-Head Attention\n\nMulti-Head Attention \nIntuition (simple analogy)\nThink of each attention head as a different expert\nlooking at the same sentence:\nHead 1: looks for subject–verb relations\nHead 2: looks for long-range dependencies\nHead 3: looks for emotional tone\nHead 4: looks for named entities\nEach expert returns one vector summarising what it \nfound. We combine all these summaries, then \ncompress them back into a single representation.\nThis allows the model to understand multiple \npatterns at the same time.\nWhy do we need multi-head attention?\nA single attention head can focus on only one type of \nsimilarity pattern at a time.\nExample:\n•It may look mostly for syntactic similarity.\n•Or mostly for semantic similarity.\n•Or mostly for positional clues.\nBut language has multiple types of relationships at \nonce. So we want attention to look at the input through \ndifferent “views”.\nMulti-head attention gives the model multiple \nindependent attention mechanisms, each with its own \nlearned projections.",
+    "metadata": {
+      "page": 23,
+      "title": "Multi-Head Attention",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: In summary the query key and value vectors are used to calculate attention scores\n\nIn summary, the query, key, and value vectors are used to calculate attention scores, \nwhich, when combined, provide a weighted representation of the input word in the \ncontext of the entire sequence. This process is repeated for each word in the sequence.",
+    "metadata": {
+      "page": 24,
+      "title": "In summary the query key and value vectors are used to calculate attention scores",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Key idea: Process the known context in parallel generate\n\nKey idea: Process the known context in parallel, generate \nnew tokens sequentially.\n•\nThe input prompt is tokenized and \nconverted into a sequence of \nembedding vectors.\n•\nMulti-head self-attention captures \nrelationships between tokens.\n•\nFeedforward networks transform each \ntoken's representation.\n•\nMultiple Transformer blocks \nprogressively refine these \nrepresentations.\n•\nThe final representation of the last token \nis used to predict the next token.\n•\nThe generated token is appended to the \nsequence, and the process repeats.\nParallel Context Processing + \nAutoregressive Generation\nHow Does an LLM Process a Prompt?",
+    "metadata": {
+      "page": 25,
+      "title": "Key idea: Process the known context in parallel generate",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nFirst use case: Language Translation",
+    "metadata": {
+      "page": 26,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nInput text is first split into pieces. Can be characters, word, \"tokens\":\n\"The detective investigated\" -> [The_] [detective_] [invest] [igat] [ed_]\nTokens are indices into the \"vocabulary\":\n[The_] [detective_] [invest] [igat] [ed_] -> [3 721 68 1337 42]\nEach vocab entry corresponds to a learned dmodel-dimensional vector.\n[3 721 68 1337 42] -> [ [0.123, -5.234, ...], [...], [...], [...], [...] ]\nInput (Tokenization and) Embedding\nPositional Encoding\nRemember attention is permutation invariant, but language is not!\n(“The mouse ate the cat” vs “The cat ate the mouse”)\nNeed to encode position of each word; just add something.\nThink  [The_] + 10   [detective_] + 20  [invest] + 30   ... but smarter (sin/cos).\nWord (token) embeddings\nUsually >30K",
+    "metadata": {
+      "page": 27,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nMulti-headed Self-Attention\nMeaning the input sequence is used to \ncreate queries, keys, and values!\nEach token can \"look around\" the whole \ninput, and decide how to update its \nrepresentation (output) based on what it \nsees.\n[The_] [detective_] [invest] [igat] [ed_]\nMHSA\n•\nEach token/vector generates one query\n•\nFor each token we get one output",
+    "metadata": {
+      "page": 28,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nFeed Forward NN\nSome people like to call it 1x1 convolution.\nA simple MLP applied to each token individually:\nzi = W2 GeLU(W1x + b1) + b2\nThink of it as each token “pondering/thinking” \nfor itself about what it has observed previously.\nThere's some weak evidence this is where \"world \nknowledge\" is stored, too.\nGeLU\nGeLU\nGeLU\nGeLU\n[The_] [detective_] [invest] [igat] [ed_]\nGeLU",
+    "metadata": {
+      "page": 29,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nResidual connections\nEach module's output has the exact same \nshape as its input.\nFollowing ResNets, the module computes \na \"residual\" instead of a new value:\nzi = Module(xi) + xi\nThis was shown to dramatically improve \ntrainability. – better flow of the gradient \nin Deep networks\nLayerNorm\nNormalization also dramatically improves trainability.\nThere's post-norm (original) \nand pre-norm (modern)\nzi = LN(Module(xi) + xi)\nzi = Module(LN(xi)) + xi\nBlock\n+\n\"Skip connection\" \n==\n\"Residual block\"",
+    "metadata": {
+      "page": 30,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nEncoding / Encoder\nSince input and output shapes are identical, we \ncan stack N such blocks.\nTypically, N=6 (\"base\"), N=12 (\"large\") or more.\nEncoder output is a \"heavily processed\" \n(think: \"high level, contextualized\") version of \nthe input tokens, i.e. a sequence.\nThis has nothing to do with the requested output yet \n(think: translation). That comes with the decoder.",
+    "metadata": {
+      "page": 31,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nWhat we want to model: p(z|x)\nfor example, in translation:\np(z | \"the detective investigated\") ∀z\nDecoding / the Decoder (alternatively Generating / the Generator)\nSeems impossible at first, but we can exactly decompose into tokens:\np(z|x) = p(z1|x) p(z2|z1,x) p(z3|z2,z1,x)...\nMeaning, we can generate the answer one token at a time.\nEach p is a full pass through the model.\nFor generating p(z3|z2,z1,x):\nx comes from the encoder,\nz1, z2 is what we have predicted so far, goes into the decoder.\nz1, z2\nx\np(z3|z2,z1,x)",
+    "metadata": {
+      "page": 32,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nThis is regular self-attention as in the encoder, to process what's been \ndecoded so far, e.g. z2,z1 in p(z3|z2,z1,x), but with a trick...\nAt training time: Masked self-attention\nIf we had to train on one single p(z3|z2,z1,x) at a time: SLOW!\nInstead, train on all p(zi|z1:i,x) simultaneously.\nHow? In the attention weights for zi, set all entries from i : N to 0.\nThis way, each token only sees the already generated ones.\nAt generation time\nThere is no such trick. We need to generate \none zi at a time. This is why autoregressive \ndecoding is extremely slow.",
+    "metadata": {
+      "page": 33,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nEach decoded token can \"look at\" the encoder's output:\nAttn(q=Wqxdec, k=Wkxenc, v=Wvxenc)\nThis is the same as in the 2014 paper.\nThis is where |x in p(z3|z2,z1,x) comes from.\n\"Cross\" attention\nxenc\nxdec\nBecause self-attention is so widely used, people have started \njust calling it \"attention\".\nHence, we now often need to explicitly call this \"cross \nattention\".\nQueries come from Decoder, \nbut the Keys and Values come from the Encoder",
+    "metadata": {
+      "page": 34,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nFeedforward and stack layers.",
+    "metadata": {
+      "page": 35,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - The Transformer architecture\n\nAttention Is All You Need - The Transformer architecture\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin\nOutput layer\nAssume we have already generated K tokens, generate the \nnext one.\nThe decoder was used to gather all information necessary to \npredict a probability distribution for the next token (K), over \nthe whole vocab. \nSimple:\nlinear projection of token K\nSoftMax normalization",
+    "metadata": {
+      "page": 36,
+      "title": "Attention Is All You Need - The Transformer architecture",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Attention Is All You Need - Summary and results\n\nAttention Is All You Need - Summary and results\n2017, Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, \nIllia Polosukhin",
+    "metadata": {
+      "page": 37,
+      "title": "Attention Is All You Need - Summary and results",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Decoder-only\n\nDecoder-only\nGPT\nEncoder-only\nBERT\nEnc-Dec\nT5\n[The_] [cat_] [MASK] [on_] [MASK] [mat_]\n[*]    [*]   [sat_]\n[*]  [the_]\n[*]\n[START] [The_] [cat_]\n[sat_]\nTranslate EN-DE: This is good.\nSummarize: state authorities dispatched…\nIs this toxic: You look beautiful today!\nDas ist gut.\nA storm in Attala caused 6 victims.\nThis is not toxic.\nTransformer image source: \"Attention Is All You Need\" paper\nModel the language\nYou have the language model, now used it",
+    "metadata": {
+      "page": 40,
+      "title": "Decoder-only",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: 2020 A Dosovitskiy L Beyer A Kolesnikov D Weissenborn X Zhai T Unterthiner M Dehghani M Minderer G Heigold S Gelly J Uszkoreit N Houlsby\n\nAn Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n2020, A Dosovitskiy, L Beyer, A Kolesnikov, D Weissenborn, X Zhai, T Unterthiner, M Dehghani, M Minderer, G Heigold, S Gelly, J Uszkoreit, N Houlsby\nVision Transformer (ViT)\nMany prior works attempted to introduce \nself-attention at the pixel level.\nFor 224px², that's 50k sequence \nlength (tokens), too much!\nThe key breakthrough in using the full \nTransformer architecture, standalone, was to \n\"tokenize\" the image by cutting it into patches\nof 16px², and treating each patch as a token, e.g. \nembedding it into input space.",
+    "metadata": {
+      "page": 42,
+      "title": "2020 A Dosovitskiy L Beyer A Kolesnikov D Weissenborn X Zhai T Unterthiner M Dehghani M Minderer G Heigold S Gelly J Uszkoreit N Houlsby",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Other Vision Generative AI with Transformers\n\nOther Vision Generative AI with Transformers\n1.Image Generation with Transformers:\n• DALL-E: developed by OpenAI, is a generative model that uses transformers to \ncreate images from textual descriptions. \n2.Style Transfer with Transformers:\n• Swapping Styles in Images: Transformers have been used for style transfer tasks, \nwhere the style of an image is transformed to resemble the style of another image. \n3.Super-Resolution with Transformers:\n• TransGAN: a transformer-based model designed for image generation tasks, \nincluding super-resolution. \n4.Video Generation with Transformers:\n• Vid2Vid Transformer: leverages transformers to capture temporal dependencies and \ngenerate coherent video sequences. They can be applied to tasks such as video \nsynthesis, video prediction, and video-to-video translation.",
+    "metadata": {
+      "page": 43,
+      "title": "Other Vision Generative AI with Transformers",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Conformer: Convolution-augmented Transformer for Speech Recognition\n\nConformer: Convolution-augmented Transformer for Speech Recognition\n2020, A Gulati, J Qin, C-C Chiu, N Parmar, Y Zhang, J Yu, W Han, S Wang, Z Zhang, Y Wu, R Pang\nLargely the same story as in computer vision.\nBut with spectrograms instead of images.\n[The_] [detective_] [invest]\n[igat]\nConformer adds a third type of block using convolutions, and \nslightly reorder blocks, but overall very transformer-like.\nExists as encoder-decoder variant, or as encoder-only variant \nwith CTC loss.\nTransformer image source: \"Attention Is All You Need\" paper\nUPDATE Sept 2022: Plain transformer model in “Whisper” by\nA Radford, J W Kim, T Xu, G Brockman, C McLeavey, I Sutskever\nOpenAI",
+    "metadata": {
+      "page": 45,
+      "title": "Conformer: Convolution-augmented Transformer for Speech Recognition",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
+  },
+  {
+    "text": "Наслов: Tokenize different modalities each in their own way some kind of\n\nTokenize different modalities each in their own way (some kind of \n\"patching\"), and send them all jointly into a Transformer...\nSeems to just work...\nCurrently an explosion of works doing this!\nImages from:\n[1] LIMoE by B Mustafa, C Riquelme, J Puigcerver, R Jenatton, N Houlsby\n[2] MERLOT Reserve by R Zellers, J Lu, X Lu, Y Yu, Y Zhao, M Salehi, A Kusupati, J Hessel, A Farhadi, Y Choi\n[3] VATT by H Akbari, L Yuan, R Qian, W-H Chuang, S-F Chang, Y Cui, B Gong\nAnything you can tokenize, you can feed to Transformer\n(and have large dataset and processing power ☺)\n[1]\n[2]\n[3]\nAnything that you can turn into tokens and feed into \nTransformer and have large data will work well",
+    "metadata": {
+      "page": 47,
+      "title": "Tokenize different modalities each in their own way some kind of",
+      "source": "IIS_P11 - Transformers.pdf"
+    }
   }
 ]
